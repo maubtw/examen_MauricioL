@@ -4,7 +4,7 @@ def main():
     calc = Areas()
 
     print("=== Calculadora de Áreas ===")
-    print("Opciones: circulo, cuadrado, rectangulo, triangulo")
+    print("Opciones: circulo (opcion nueva), rectangulo, cuadrado")
     figura = input("Elige una figura: ").lower()
 
     calc.leer_datos(figura)

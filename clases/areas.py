@@ -6,7 +6,7 @@ class Areas:
 
     def leer_datos(self, figura):
         if figura == "circulo":
-            radio = float(input("Ingresa el radio del circulo: "))
+            radio = float(input("Ingresa el radio del circulo actualizado"))
             self.resultado = math.pi * (radio ** 2)
 
         elif figura == "cuadrado":
